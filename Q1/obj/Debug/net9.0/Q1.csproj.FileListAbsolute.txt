@@ -1,0 +1,14 @@
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\bin\Debug\net9.0\Q1.exe
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\bin\Debug\net9.0\Q1.deps.json
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\bin\Debug\net9.0\Q1.runtimeconfig.json
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\bin\Debug\net9.0\Q1.dll
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\bin\Debug\net9.0\Q1.pdb
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\obj\Debug\net9.0\Q1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\obj\Debug\net9.0\Q1.AssemblyInfoInputs.cache
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\obj\Debug\net9.0\Q1.AssemblyInfo.cs
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\obj\Debug\net9.0\Q1.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\obj\Debug\net9.0\Q1.dll
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\obj\Debug\net9.0\refint\Q1.dll
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\obj\Debug\net9.0\Q1.pdb
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\obj\Debug\net9.0\Q1.genruntimeconfig.cache
+C:\Users\ACER\Downloads\Week3 workshop solution\Q1\obj\Debug\net9.0\ref\Q1.dll
